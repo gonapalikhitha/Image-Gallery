@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> Image Gallery</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- TITLE -->
+
+  <div class="title">
+    <h1>Image Gallery</h1>
+    <p>Elegant Responsive Image Gallery with Hover Effects & Lightbox</p>
+  </div>
+
+  <!-- FILTER BUTTONS -->
+
+  <div class="buttons">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('travel')">Travel</button>
+    <button onclick="filterImages('city')">City</button>
+  </div>
+
+  <!-- GALLERY -->
+
+  <div class="gallery">
+
+    <div class="card nature">
+      <img src="https://picsum.photos/id/1015/700/500" onclick="openLightbox(0)">
+      <div class="overlay">
+        <h3>Nature View</h3>
+        <p>Beautiful pink sky aesthetic</p>
+      </div>
+    </div>
+
+    <div class="card city">
+      <img src="https://picsum.photos/id/1011/700/500" onclick="openLightbox(1)">
+      <div class="overlay">
+        <h3>City Lights</h3>
+        <p>Modern urban beauty</p>
+      </div>
+    </div>
+
+    <div class="card travel">
+      <img src="https://picsum.photos/id/1025/700/500" onclick="openLightbox(2)">
+      <div class="overlay">
+        <h3>Travel Mood</h3>
+        <p>Adventure and memories</p>
+      </div>
+    </div>
+
+    <div class="card nature">
+      <img src="https://picsum.photos/id/1043/700/500" onclick="openLightbox(3)">
+      <div class="overlay">
+        <h3>Forest Theme</h3>
+        <p>Peaceful natural vibes</p>
+      </div>
+    </div>
+
+    <div class="card city">
+      <img src="https://picsum.photos/id/1031/700/500" onclick="openLightbox(4)">
+      <div class="overlay">
+        <h3>Night City</h3>
+        <p>Pink neon atmosphere</p>
+      </div>
+    </div>
+
+    <div class="card travel">
+      <img src="https://picsum.photos/id/1050/700/500" onclick="openLightbox(5)">
+      <div class="overlay">
+        <h3>Vacation Time</h3>
+        <p>Luxury aesthetic destination</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- LIGHTBOX -->
+
+  <div class="lightbox" id="lightbox">
+
+    <span class="close" onclick="closeLightbox()">&times;</span>
+
+    <img id="lightbox-img">
+
+    <div class="nav">
+      <button onclick="prevImage()">⬅ Prev</button>
+      <button onclick="nextImage()">Next ➡</button>
+    </div>
+
+  </div>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+
+</body>
+</html>
