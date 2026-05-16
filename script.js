@@ -9,7 +9,6 @@ const images = [
 
 let currentIndex = 0;
 
-// OPEN LIGHTBOX
 
 function openLightbox(index){
 
@@ -20,14 +19,14 @@ function openLightbox(index){
   document.getElementById("lightbox-img").src = images[currentIndex];
 }
 
-// CLOSE LIGHTBOX
+
 
 function closeLightbox(){
 
   document.getElementById("lightbox").style.display = "none";
 }
 
-// NEXT IMAGE
+
 
 function nextImage(){
 
@@ -36,7 +35,7 @@ function nextImage(){
   document.getElementById("lightbox-img").src = images[currentIndex];
 }
 
-// PREVIOUS IMAGE
+
 
 function prevImage(){
 
@@ -45,7 +44,7 @@ function prevImage(){
   document.getElementById("lightbox-img").src = images[currentIndex];
 }
 
-// FILTER FUNCTION
+
 
 function filterImages(category){
 
